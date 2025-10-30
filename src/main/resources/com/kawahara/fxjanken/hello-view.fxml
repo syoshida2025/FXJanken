@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane fx:id="JankenPane" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="364.0" prefWidth="500.0" style="-fx-background-color: White;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kawahara.fxjanken.HelloController">
+   <children>
+      <ImageView fx:id="imagePC" fitHeight="200.0" fitWidth="200.0" layoutX="277.0" layoutY="35.0" pickOnBounds="true" preserveRatio="true" />
+      <ImageView fx:id="imageYou" fitHeight="200.0" fitWidth="200.0" layoutX="23.0" layoutY="35.0" pickOnBounds="true" preserveRatio="true" />
+      <Button fx:id="buttonJanken" layoutX="60.0" layoutY="274.0" mnemonicParsing="false" onAction="#onJankenButtonClick" text="じゃんけん">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="buttonRock" disable="true" layoutX="264.0" layoutY="274.0" mnemonicParsing="false" onAction="#OnRockClicked" text=" グー  ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="buttonScissors" disable="true" layoutX="331.0" layoutY="274.0" mnemonicParsing="false" onAction="#OnScissorsClicked" text="チョキ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="buttonPaper" disable="true" layoutX="394.0" layoutY="274.0" mnemonicParsing="false" onAction="#OnPaperClicked" text=" パー  ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Separator layoutX="250.0" layoutY="11.0" orientation="VERTICAL" prefHeight="250.0" />
+      <Label layoutX="374.0" layoutY="7.0" text="PC">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <Label fx:id="labelPon" disable="true" layoutX="160.0" layoutY="280.0" text=" ポン　">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <TextField fx:id="commentField" layoutY="325.0" prefHeight="25.0" prefWidth="500.0">
+         <font>
+            <Font size="18.0" />
+         </font></TextField>
+      <Label layoutX="94.0" layoutY="3.0" text="あなた">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+   </children>
+</Pane>
