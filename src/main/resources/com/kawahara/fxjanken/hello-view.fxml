@@ -38,7 +38,7 @@
          <font>
             <Font size="18.0" />
          </font></Label>
-      <TextField fx:id="commentField" layoutY="325.0" prefHeight="25.0" prefWidth="500.0">
+      <TextField fx:id="commentField" layoutY="325.0" prefHeight="39.0" prefWidth="457.0">
          <font>
             <Font size="18.0" />
          </font></TextField>
@@ -46,5 +46,6 @@
          <font>
             <Font size="18.0" />
          </font></Label>
+      <Button fx:id="buttonVer" layoutX="456.0" layoutY="325.0" mnemonicParsing="false" onAction="#OnVerClicked" prefHeight="39.0" prefWidth="44.0" text="Ver." />
    </children>
 </Pane>

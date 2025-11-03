@@ -14,10 +14,16 @@ import java.nio.file.Paths;
 public class HelloController {
     public Pane JankenPane;
     public Button buttonJanken;
+    @FXML
+    public Button buttonVer;
 
     final int ROCK = 0;
     final int SCISSORS = 1;
     final int PAPER = 2;
+
+    String programName = "じゃんけん プログラム";
+    String version = "1.0.0.0";
+    String copyRight = "S.Yoshida (C) 2025";
 
     String pon = "  ポン  ";
     String aiko = "あいこで";
@@ -27,6 +33,9 @@ public class HelloController {
     private final Image Rock = new Image(path + "\\Pics\\Rock.jpg");
     private final Image Scissors = new Image(path + "\\pics\\Scissors.jpg");
     private final Image Paper = new Image(path + "\\pics\\Paper.jpg");
+//    private final Image Ver = new Image(path + "\\pics\\i.png");
+//    ImageView iv = new ImageView(Ver);
+//    buttonVer.setGraphic(iv);
     Image[] imageTable = {Rock, Scissors, Paper};
 
     int wonCount = 0;
@@ -97,6 +106,14 @@ public class HelloController {
         DoJanken(PAPER);
     }
 
+    @FXML
+    protected void OnVerClicked(){
+        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        alert.setTitle("Version");
+        alert.setHeaderText(programName);
+        alert.setContentText("Version : " + version + "\nCopyRight : " + copyRight);
+        alert.showAndWait();
+    }
     @FXML
     public void initialize() {
         commentField.setText("じゃんけんゲーム開始！");
